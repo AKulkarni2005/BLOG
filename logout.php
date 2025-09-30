@@ -1,0 +1,9 @@
+<?php
+require 'config.php';
+
+$_SESSION = [];          // clear session variables
+session_destroy();       // destroy the session
+
+header("Location: login.php");
+exit;
+?>
